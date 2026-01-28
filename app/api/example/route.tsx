@@ -7,7 +7,7 @@ export async function GET(request: NextRequest) {
   try {
     const cookieStore = await cookies();
 
-    const response = await api.get(/*<tipe of data>*/ '/api/', {
+    const response = await api.get/*<type of data>*/('/api/', {
       headers: {
         Cookie: cookieStore.toString(),
       },
